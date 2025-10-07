@@ -18,3 +18,9 @@ return "оштбка деления на ноль"
 printf("простой калькулятор")
 printf("доступные операции : + - * /")
 
+def get_number(prompt):
+while True:
+try:
+	return float(input(prompt))
+expert ValueError:
+print("ошибка: введите число")
