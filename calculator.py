@@ -14,7 +14,14 @@ return a/b
 esle:
 return "оштбка деления на ноль"
 
+def power(a,b):
+return a**b
+
+def square_root(a):
+return a**0.5
+
 # основная программа 
-printf("простой калькулятор")
-printf("доступные операции : + - * /")
+printf("улучшенный калькулятор")
+printf("доступные операции : + - * / + = sqrt")
+bash
 
